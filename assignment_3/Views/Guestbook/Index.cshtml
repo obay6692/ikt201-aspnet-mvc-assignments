@@ -1,0 +1,37 @@
+﻿@model IEnumerable<assignment_3.Models.GuestbookEntry>
+
+@{
+    ViewData["Title"] = "Guestbook";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+
+<!-- dkdosokdoksdok -->
+
+
+<table class="table">
+    <thead>
+    <tr>
+        <th>Name</th>
+        <th>Title</th>
+        <th>Message</th>
+    </tr>
+    </thead>
+    <tbody>
+    @foreach (var entry in Model)
+    {
+        
+        // sjsjhdhdhidhi
+        <tr>
+            <td>@entry.Name</td>
+            <td>@entry.Title</td>
+            <td>@entry.Message</td>
+        </tr>
+    }
+    </tbody>
+</table>
+
+<p>
+    <a asp-controller="Guestbook" asp-action="Add" class="btn btn-primary">Add New Entry</a>
+</p>

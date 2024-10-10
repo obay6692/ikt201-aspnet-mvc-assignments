@@ -1,0 +1,50 @@
+﻿@model assignment_3.Models.GuestbookEntry
+
+@{
+    ViewData["Title"] = "Add Guestbook Entry";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<!-- form group for navn -->
+<form asp-action="Add" method="post">
+    <div class="form-group">
+        <label asp-for="Name" class="control-label"></label>
+        <input asp-for="Name" class="form-control" id="Name" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+    
+    <!-- for tittel -->
+    <div class="form-group">
+        <label asp-for="Title" class="control-label"></label>
+        
+        <input asp-for="Title" class="form-control" id="Title" />
+        <span asp-validation-for="Title" class="text-danger"></span>
+    </div>
+    
+    
+    <!-- for meelding -->
+    <div class="form-group">
+        <label asp-for="Message" class="control-label"></label>
+        <textarea asp-for="Message" class="form-control" id="Message"></textarea>
+        <span asp-validation-for="Message" class="text-danger"></span>
+    </div>
+    
+    
+    
+    
+    
+    
+    <!-- submit knappen -->
+    
+    
+    
+    
+    <div class="form-group">
+        <button type="submit" id="Submit" class="btn btn-primary">Submit</button>
+    </div>
+</form>
+
+<p>
+    <a asp-controller="Guestbook" asp-action="Index" class="btn btn-secondary">Back to List</a>
+</p>
