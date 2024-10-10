@@ -1,0 +1,23 @@
+@model assignment_4.Models.BlogPost
+
+
+<form asp-action="Edit" method="post">
+    <!-- Hidden field for post Id -->
+    <input type="hidden" asp-for="Id" />
+    @Html.AntiForgeryToken()
+
+    <div>
+        <label for="Title">Title</label>
+        <input id="Title" asp-for="Title" />
+    </div>
+
+    <div>
+        <label for="Summary">Summary</label>
+        <input id="Summary" asp-for="Summary">
+    </div>
+    <div>
+        <label for="Content">Content</label>
+        <textarea id="Content" asp-for="Content"></textarea>
+    </div>
+    <button id="Submit" type="submit">Save</button>
+</form>

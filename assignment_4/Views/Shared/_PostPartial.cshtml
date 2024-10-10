@@ -1,0 +1,9 @@
+﻿@model assignment_4.Models.BlogPost
+
+<div class="blog-post">
+    <h2 class="Title">@Model.Title</h2>
+    <p class="Nickname">@Model.User.Nickname</p>
+    <p class="Summary">@Model.Summary</p>
+    <p class="Content">@Model.Content</p>
+    <p class="Time">@Model.CreatedAt.ToString("dd.MM.yyyy")</p>
+</div>

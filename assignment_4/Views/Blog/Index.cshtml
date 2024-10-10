@@ -1,0 +1,8 @@
+﻿@model IEnumerable<assignment_4.Models.BlogPost>
+
+<h1>Blog Posts</h1>
+
+@foreach (var post in Model.OrderByDescending(p => p.CreatedAt))
+{
+    <partial name="_PostPartial" model="post" />
+}
