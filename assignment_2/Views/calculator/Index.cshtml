@@ -1,37 +1,44 @@
 ﻿<!DOCTYPE html>
-<html lang="en">
+<html lang="no">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Calculator</title>
-    <link href="calculator.css" rel="stylesheet">
-    <script src="calculator.js" defer></script>
+    <title>Kalkulator</title>
+    <link rel="stylesheet" href="~/css/calculator.css"/> 
+    <script src="~/js/calculator.js"></script>
 </head>
 <body>
-<div class="calculator-grid">
-    <div class="output">
-        <div data-previous-operand class="previous-operand"></div>
-        <div data-current-operand class="current-operand"></div>
+
+<!-- Kalkulator container -->
+<div class="calculator-container">
+
+    <!-- Display for resultater og inntastninger -->
+    <input type="text" id="display" readonly />
+
+    <div class="button-grid">
+        <button onclick="clearAll()" id="reset">C</button>
+        <button onclick="clearEntry()" id="clear">CE</button>
+        <button onclick="addNumber('7')" id="seven">7</button>
+        <button onclick="addNumber('8')" id="eight">8</button>
+        <button onclick="addNumber('9')" id="nine">9</button>
+        <button onclick="setOperator('/')" id="divide">/</button>
+
+        <button onclick="addNumber('4')" id="four">4</button>
+        <button onclick="addNumber('5')" id="five">5</button>
+        <button onclick="addNumber('6')" id="six">6</button>
+        <button onclick="setOperator('*')" id="multiply">*</button>
+
+        <button onclick="addNumber('1')" id="one">1</button>
+        <button onclick="addNumber('2')" id="two">2</button>
+        <button onclick="addNumber('3')" id="three">3</button>
+        <button onclick="setOperator('-')" id="minus">-</button>
+
+        <button onclick="addNumber('0')" id="zero">0</button>
+        <button onclick="getResult()" id="equals">=</button>
+        <button onclick="setOperator('+')" id="plus">+</button>
     </div>
-    <button data-all-clear class="span-two">AC</button>
-    <button data-delete>DEL</button>
-    <button data-operation>÷</button>
-    <button data-number>1</button>
-    <button data-number>2</button>
-    <button data-number>3</button>
-    <button data-operation>*</button>
-    <button data-number>4</button>
-    <button data-number>5</button>
-    <button data-number>6</button>
-    <button data-operation>+</button>
-    <button data-number>7</button>
-    <button data-number>8</button>
-    <button data-number>9</button>
-    <button data-operation>-</button>
-    <button data-number>.</button>
-    <button data-number>0</button>
-    <button data-equals class="span-two">=</button>
+
 </div>
+
 </body>
 </html>
