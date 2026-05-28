@@ -1,8 +1,46 @@
-.idea
-bin
-cmake-build-*
-obj
-venv
+# IDE / OS
+.idea/
+.vscode/
+.vs/
+*.swp
+.DS_Store
+Thumbs.db
+
+# .NET build outputs
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+
+# Build / publish
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Pp]ublish/
+PublishProfiles/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# Local databases
 *.db
+*.db-shm
+*.db-wal
+*.mdf
+*.ldf
+
+# Other
+cmake-build-*
+venv/
+.venv/
+__pycache__/
 *.pyc
 *.swp
+
+# Secrets
+secrets.json
+appsettings.*.Local.json
